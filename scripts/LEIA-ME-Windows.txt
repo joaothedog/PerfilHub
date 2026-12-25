@@ -1,0 +1,22 @@
+﻿PerfilHub para Windows (versão portátil, 64 bits)
+
+COMO ABRIR
+1. Instale o Google Chrome, se ainda não tiver.
+2. Extraia a pasta PerfilHub inteira do arquivo .zip. Não abra o programa de dentro do zip.
+3. Abra PerfilHub.exe.
+   O Windows pode mostrar "O Windows protegeu o computador", porque o programa não tem
+   assinatura digital. Clique em "Mais informações" e depois em "Executar assim mesmo".
+
+ONDE FICAM OS DADOS
+%APPDATA%\PerfilHub, fora desta pasta. Apagar ou trocar a pasta do programa não apaga os perfis.
+Não copie os perfis do Linux: os logins e as senhas são protegidos por computador.
+
+O QUE CONFERIR NA PRIMEIRA VEZ
+[ ] Criar dois perfis, abrir, entrar em um site, fechar pelo PerfilHub e abrir de novo: o login continua?
+[ ] Perfil com proxy: o site que mostra o IP exibe o IP do proxy?
+[ ] Perfil com fuso horário diferente: um site de "meu fuso horário" mostra o fuso escolhido?
+[ ] Perfil com idioma diferente: os sites abrem no idioma escolhido?
+[ ] "Restaurar abas": as abas voltam ao reabrir o perfil?
+[ ] Sincronizar: a janela principal fica colorida e as janelas ficam em grade, sem sobreposição?
+[ ] Clicar em um campo e digitar: o texto aparece em todas as janelas?
+[ ] Ctrl+Alt+P pausa e Ctrl+Alt+D encerra e fecha as janelas?

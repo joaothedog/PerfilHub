@@ -1,0 +1,12 @@
+{
+  "name": "perfilhub",
+  "productName": "PerfilHub",
+  "version": "0.1.0",
+  "description": "Gerenciador de perfis de navegador isolados",
+  "private": true,
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "./iniciar.sh",
+    "test": "node --test test/"
+  }
+}
